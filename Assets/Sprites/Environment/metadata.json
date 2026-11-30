@@ -1,0 +1,26 @@
+{
+  "jobId": "job_9b59e29e70be4007a0f57c593846bbf1",
+  "imageCount": 3,
+  "failureCount": 0,
+  "images": [
+    {
+      "index": "01",
+      "fileName": "01_image-01_a020648d.png",
+      "name": "image-01",
+      "jobId": "job_9b59e29e70be4007a0f57c593846bbf1"
+    },
+    {
+      "index": "02",
+      "fileName": "02_image-02_2d0f372d.png",
+      "name": "image-02",
+      "jobId": "job_9b59e29e70be4007a0f57c593846bbf1"
+    },
+    {
+      "index": "03",
+      "fileName": "03_image-03_794cb2ae.png",
+      "name": "image-03",
+      "jobId": "job_9b59e29e70be4007a0f57c593846bbf1"
+    }
+  ],
+  "failures": []
+}
